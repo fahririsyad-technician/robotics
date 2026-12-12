@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Fahri Risyad — Industrial Automation and Robotics Technician portfolio">
+<meta name="theme-color" content="#0b1220">
+<title>Fahri Risyad | Robotics & Automation</title>
+<style>
+:root{--bg:#0b1220;--panel:#111d30;--text:#edf5ff;--muted:#a8b8cd;--line:#26364c;--mint:#55ddc6;--blue:#83aaff;--max:1100px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 85% 0,#183653 0,transparent 32rem),var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:5;background:#0b1220dd;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{height:70px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:900;letter-spacing:.08em}.brand span{color:var(--mint)}nav{display:flex;gap:24px;color:var(--muted);font-size:.92rem}nav a:hover{color:var(--mint)}
+.menu{display:none;background:var(--panel);color:var(--text);border:1px solid var(--line);padding:8px 12px;border-radius:9px}
+.hero{padding:90px 0 75px;display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center}.eyebrow{color:var(--mint);font-size:.78rem;font-weight:800;letter-spacing:.15em;text-transform:uppercase}
+h1{font-size:clamp(2.8rem,6vw,5.1rem);line-height:1.04;letter-spacing:-.055em;margin:15px 0}h1 span{color:var(--mint)}h2{font-size:clamp(1.9rem,4vw,2.7rem);line-height:1.15;letter-spacing:-.04em;margin:8px 0 12px}
+.lead{color:var(--muted);font-size:1.1rem;max-width:640px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+.btn{display:inline-block;padding:11px 17px;border:1px solid var(--line);border-radius:10px;font-weight:750}.btn.primary{background:var(--mint);color:#07151b;border-color:var(--mint)}.btn:hover{transform:translateY(-2px)}
+.hero-card,.card{background:linear-gradient(145deg,#14243a,#101a2a);border:1px solid var(--line);border-radius:18px;padding:23px}
+.robot{aspect-ratio:1.25;display:grid;place-items:center;border-radius:13px;background:radial-gradient(circle,#1c5b61 0,transparent 48%),#0d1929}.robot svg{width:86%;max-width:330px}.status{color:var(--muted);font-size:.9rem;margin-top:15px}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--mint);margin-right:8px;box-shadow:0 0 12px var(--mint)}
+section{padding:65px 0;border-top:1px solid var(--line)}.intro{max-width:680px;margin-bottom:28px}.sub,.card p,.card li{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card h3{margin:0 0 8px}.card p{font-size:.95rem}.symbol{font-size:1.4rem;color:var(--mint);margin-bottom:8px}.tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:13px}.tag{font-size:.78rem;color:#c7d8eb;border:1px solid var(--line);border-radius:30px;padding:4px 9px}
+.project{height:100%}.project .type{font-size:.75rem;color:var(--mint);font-weight:800;letter-spacing:.12em;text-transform:uppercase}.project ul{padding-left:19px}.timeline{border-left:1px solid #397e79;margin-left:8px;padding-left:24px;display:grid;gap:23px}.job{position:relative}.job:before{content:"";position:absolute;left:-30px;top:9px;width:10px;height:10px;border-radius:50%;background:var(--mint)}.job h3{margin:0}.role{color:var(--blue);font-weight:700}.job p{color:var(--muted);margin:5px 0}
+.contact{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:.88rem}
+@media(max-width:780px){.hero{grid-template-columns:1fr;padding:60px 0}.grid{grid-template-columns:repeat(2,1fr)}nav{display:none;position:absolute;top:70px;left:0;right:0;background:#0d1929;padding:18px 22px;flex-direction:column;gap:14px}nav.open{display:flex}.menu{display:block}}
+@media(max-width:560px){.wrap{width:calc(100% - 28px)}.grid{grid-template-columns:1fr}section{padding:50px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="#home">FAHRI<span>.</span></a><button class="menu" id="menuBtn" aria-expanded="false">Menu</button>
+<nav id="nav"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav></div></header>
+<main id="home">
+<div class="wrap hero"><div><div class="eyebrow">Industrial Automation · Robotics · Engineering</div>
+<h1>Building smarter<br><span>automation</span> systems.</h1>
+<p class="lead">Hello, I'm <strong>Fahri Risyad</strong> — an Industrial Robotics and Automation Technician focused on robot installation, programming support, machine integration, testing, and troubleshooting.</p>
+<div class="actions"><a class="btn primary" href="#projects">Explore projects ↗</a><a class="btn" href="#contact">Contact me</a></div></div>
+<aside class="hero-card"><div class="robot"><svg viewBox="0 0 360 270" fill="none" aria-label="Decorative robotic arm illustration"><path d="M55 230H305" stroke="#48617b" stroke-width="8" stroke-linecap="round"/><path d="M130 229L145 190L185 170L220 122L264 95" stroke="#55ddc6" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/><path d="M130 229L145 190L185 170L220 122L264 95" stroke="#d1fff7" stroke-opacity=".5" stroke-width="3"/><circle cx="145" cy="190" r="18" fill="#173d4b" stroke="#55ddc6" stroke-width="7"/><circle cx="220" cy="122" r="17" fill="#173d4b" stroke="#55ddc6" stroke-width="7"/><path d="M258 87L282 72L301 88L288 112L264 116L251 101Z" fill="#83aaff" stroke="#c4d7ff" stroke-width="3"/><path d="M295 82L322 67M294 98L326 106" stroke="#c4d7ff" stroke-width="7" stroke-linecap="round"/><path d="M100 229V211Q100 194 117 194H157V242H100Z" fill="#29415c" stroke="#83aaff" stroke-width="3"/><path d="M82 242H177V253H82Z" fill="#83aaff"/></svg></div><div class="status"><span class="dot"></span>Focused on robotics & industrial automation</div><div class="tags"><span class="tag">ESTUN</span><span class="tag">DOBOT</span><span class="tag">PLC</span><span class="tag">HMI</span></div></aside></div>
+<section id="about"><div class="wrap"><div class="intro"><div class="eyebrow">01 / About</div><h2>About me</h2><p class="sub">I support industrial automation systems and robotic applications in production environments.</p></div><div class="card"><p>My experience includes industrial robot installation and setup, motion sequence coordination, Pick & Place applications, machine integration, testing, and troubleshooting. I enjoy learning new technologies and improving system reliability through practical engineering work.</p><p><em>Project details and workplace images should only be published when permitted by the relevant company or client.</em></p></div></div></section>
+<section id="skills"><div class="wrap"><div class="intro"><div class="eyebrow">02 / Capabilities</div><h2>Technical skills</h2><p class="sub">Technologies and engineering areas I have worked with or supported.</p></div><div class="grid">
+<article class="card"><div class="symbol">⌁</div><h3>Industrial Robotics</h3><p>Robot installation, setup, motion sequence support, testing, and troubleshooting.</p><div class="tags"><span class="tag">ESTUN</span><span class="tag">DOBOT</span></div></article>
+<article class="card"><div class="symbol">▦</div><h3>PLC & Control</h3><p>PLC hardware support, I/O checks, and basic program troubleshooting.</p><div class="tags"><span class="tag">Mitsubishi FX5U</span><span class="tag">IDEC FC6A</span></div></article>
+<article class="card"><div class="symbol">▣</div><h3>HMI & Communication</h3><p>HMI configuration support and industrial communication testing.</p><div class="tags"><span class="tag">Weintek</span><span class="tag">Modbus TCP</span></div></article>
+<article class="card"><div class="symbol">⚙</div><h3>Machine Integration</h3><p>Robot-to-machine integration support and material handling applications.</p><div class="tags"><span class="tag">Pick & Place</span><span class="tag">CNC</span></div></article>
+<article class="card"><div class="symbol">⌕</div><h3>Troubleshooting</h3><p>Inspection, testing, fault finding, technical adjustment, and validation.</p><div class="tags"><span class="tag">Electrical</span><span class="tag">Automation</span></div></article>
+<article class="card"><div class="symbol">▤</div><h3>Documentation</h3><p>Preparing work documentation, recording test results, and organizing technical information.</p><div class="tags"><span class="tag">Reports</span><span class="tag">Technical docs</span></div></article>
+</div></div></section>
+<section id="projects"><div class="wrap"><div class="intro"><div class="eyebrow">03 / Selected work</div><h2>Project experience</h2><p class="sub">Selected industrial robotics implementation activities.</p></div><div class="grid">
+<article class="card project"><div class="type">Robotic welding</div><h3>ESTUN Robotic Welding Installation</h3><p><strong>ADR Group (PT. SSO)</strong></p><ul><li>Supported ESTUN robot installation and setup for welding.</li><li>Assisted configuration and implementation in the production area.</li><li>Performed movement and function testing, adjustments, and troubleshooting.</li></ul><div class="tags"><span class="tag">ESTUN</span><span class="tag">Welding</span><span class="tag">Testing</span></div></article>
+<article class="card project"><div class="type">Material handling</div><h3>ESTUN Material Handling & Machine Integration</h3><p><strong>Chemco Harapan Nusantara</strong></p><ul><li>Supported ESTUN installation and configuration.</li><li>Implemented Pick & Place support for Die Casting products.</li><li>Integrated robot operation with a Toshiba machine and tested motion sequences.</li></ul><div class="tags"><span class="tag">Pick & Place</span><span class="tag">Toshiba</span><span class="tag">Integration</span></div></article>
+<article class="card project"><div class="type">Material handling</div><h3>ESTUN Robotic Material Handling</h3><p><strong>Garuda Metalindo</strong></p><ul><li>Supported installation and setup for CNC product handling.</li><li>Supported Pick & Place transfer from CNC machines.</li><li>Supported product transfer to QC and system troubleshooting.</li></ul><div class="tags"><span class="tag">ESTUN</span><span class="tag">CNC</span><span class="tag">QC</span></div></article>
+</div></div></section>
+<section id="experience"><div class="wrap"><div class="intro"><div class="eyebrow">04 / Career</div><h2>Work experience</h2><p class="sub">Professional experience across robotics, automation, and technical support.</p></div><div class="timeline">
+<div class="job"><h3>Anugrah Teknik Tama</h3><div class="role">Technical Programmer Robotic & Engineering Support</div><p>Supporting robot programming, installation, integration, testing, and troubleshooting for ESTUN and DOBOT applications.</p></div>
+<div class="job"><h3>Printmate Indonesia</h3><div class="role">Technical Development Support</div><p>Textile sublimation machine support, including troubleshooting, testing, installation, and user training for Atexco equipment.</p></div>
+<div class="job"><h3>PT. Lestari Elektrik Otomasi</h3><div class="role">Technical Support Engineering</div><p>Technical support in electrical and industrial automation environments, including work with IDEC FC6A PLC.</p></div>
+</div></div></section>
+<section id="contact"><div class="wrap contact"><div><div class="eyebrow">05 / Get in touch</div><h2>Let's connect.</h2><p class="sub">Open to professional networking and opportunities in robotics and industrial automation.</p></div><div class="actions"><a class="btn primary" href="https://github.com/fahririsyad-technician" target="_blank" rel="noopener">GitHub profile ↗</a><a class="btn" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></div></div></section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> Fahri Risyad · Industrial Automation & Robotics Portfolio</div></footer>
+<script>
+const btn=document.getElementById('menuBtn'),nav=document.getElementById('nav');
+btn.addEventListener('click',()=>{const open=nav.classList.toggle('open');btn.setAttribute('aria-expanded',String(open));});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');btn.setAttribute('aria-expanded','false');}));
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>
